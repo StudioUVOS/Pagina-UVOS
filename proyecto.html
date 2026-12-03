@@ -147,37 +147,37 @@
 
             </div>
 
-            <!-- Bloques base listos para completar -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="rounded-xl bg-dark-card border border-dark-border p-6 card-hover">
-                    <h2 class="text-lg font-bold text-white mb-2 text-center" >Objetivo General</h2>
-                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
-                        Desarrollar un programa en lenguaje C mediante Dev-C++, utilizando funciones básicas y un menú interactivo, para presentar una historia en formato novela o manga apoyado en ilustraciones creadas en Krita y exportadas a un archivo HTML básico.
-                    </p>
-                </div>
-
-                        <div class="rounded-xl bg-dark-card border border-dark-border p-6 card-hover">
-            <h2 class="text-lg font-bold text-white mb-3 text-center">Objetivos Específicos</h2>
-            <ol class="list-decimal list-inside space-y-2 text-xs sm:text-sm text-gray-400 leading-relaxed">
-                <li>
-                    <strong class="text-gray-200">Redactar y estructurar</strong> la historia original en versión novela (texto) y versión manga (guion gráfico).
-                </li>
-                <li>
-                    <strong class="text-gray-200">Ilustrar y exportar</strong> al menos 12 páginas de manga en Krita para su uso visual.
-                </li>
-                <li>
-                    <strong class="text-gray-200">Maquetar</strong> un archivo HTML básico que organice y muestre las páginas del manga.
-                </li>
-                <li>
-                    <strong class="text-gray-200">Programar</strong> en C (Dev-C++) un menú y funciones básicas para leer la novela o abrir el manga en HTML.
-                </li>
-                <li>
-                    <strong class="text-gray-200">Validar</strong> el funcionamiento del menú, las escenas y la carga de ambos formatos en PC.
-                </li>
-            </ol>
-        </div>
+                <!-- Bloques base listos para completar -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="rounded-xl bg-dark-card border border-dark-border p-6 card-hover">
+                <h2 class="text-lg font-bold text-white mb-2 text-center">Objetivo General</h2>
+                <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                    Desarrollar un programa en lenguaje C mediante Dev-C++, utilizando funciones básicas, manejo de archivos mediante <code class="text-gray-200">fprintf</code> y <code class="text-gray-200">fscanf</code> y un menú interactivo, para presentar una historia extensa en formato novela y la adaptación de un capítulo en formato manga a través de un archivo HTML generado con ilustraciones creadas en Krita.
+                </p>
             </div>
 
+            <div class="rounded-xl bg-dark-card border border-dark-border p-6 card-hover">
+                <h2 class="text-lg font-bold text-white mb-3 text-center">Objetivos Específicos</h2>
+                <ol class="list-decimal list-inside space-y-2 text-xs sm:text-sm text-gray-400 leading-relaxed">
+                    <li>
+                        <strong class="text-gray-200">Redactar y estructurar</strong> el guion completo de la historia original en formato novela extensa.
+                    </li>
+                    <li>
+                        <strong class="text-gray-200">Adaptar y exportar</strong> un capítulo de la novela al formato manga, ilustrando en Krita al menos 12 páginas para su uso visual.
+                    </li>
+                    <li>
+                        <strong class="text-gray-200">Programar</strong> en C el manejo de archivos con <code class="text-gray-200">fprintf</code> y <code class="text-gray-200">fscanf</code> para leer o procesar datos y generar el archivo HTML que organice y muestre las páginas del manga.
+                    </li>
+                    <li>
+                        <strong class="text-gray-200">Desarrollar</strong> en Dev-C++ un menú interactivo y funciones básicas que permitan elegir entre leer la novela completa o visualizar el capítulo de manga.
+                    </li>
+                    <li>
+                        <strong class="text-gray-200">Validar</strong> el funcionamiento del menú, la lectura de la novela, la generación del HTML con <code class="text-gray-200">fprintf</code> y <code class="text-gray-200">fscanf</code> y la carga correcta de las imágenes en PC.
+                    </li>
+                </ol>
+            </div>
+        </div>
+        
         </div>
     </main>
 
@@ -201,71 +201,63 @@
     <summary class="flex items-center justify-center p-6 cursor-pointer hover:bg-dark-surface transition-colors">
         <div class="w-full text-center">
             <h3 class="text-lg sm:text-xl font-bold text-white mb-1">Parámetros de la historia</h3>
-            <p class="text-xs sm:text-sm text-gray-400">Haz clic para visualizar los 15 parámetros</p>
+            <p class="text-xs sm:text-sm text-gray-400">Haz clic para visualizar los parámetros</p>
         </div>
     </summary>
 
-    <!-- CONTENIDO DESPLEGABLE (15 parámetros juntos y legibles) -->
+    <!-- CONTENIDO DESPLEGABLE (13 parámetros juntos y legibles) -->
     <div class="p-4 sm:p-5 pt-3 border-t border-dark-border/60 bg-dark-surface/50 space-y-2">
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">1. Desarrollo del protagonista</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Motivación clara, defecto o limitación real y cambio o decisión clave durante la historia.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">1. Narración</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Es la base de la obra y evalúa qué tan bien escrita y contada está la historia junto con su capacidad para atrapar al lector</p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">2. Cero clichés comunes</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Evitar soluciones mágicas de la nada, poderes gratuitos sin costo o tramas recicladas sin giro propio.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">2. Desarrollo de personajes principales y secundarios</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Busca que los protagonistas evolucionen con motivaciones claras y que los secundarios aporten valor real sin ser relleno</p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">3. Coherencia</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Las acciones, reglas del mundo y reacciones de los personajes deben ser lógicas y consistentes.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">3. Diseño</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Se enfoca en el apartado estético y visual además de la ambientación y la identidad de la obra</p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">4. Premisa clara</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Idea central comprensible desde el inicio sin enredos innecesarios.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">4. Ritmo rápido</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Define una historia ágil que mantiene la tensión y avanza sin pausas innecesarias pero sin atropellar los eventos</p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">5. Conflicto principal</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Problema concreto que impulsa la trama y obliga al personaje a actuar.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">5. Consecuencias reales</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Exige que los errores tengan un costo y existan derrotas para evitar que los personajes ganen por simple conveniencia del guion</p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">6. Reglas del mundo</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Límites definidos sobre cómo funciona el entorno, la tecnología, la magia o la sociedad.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">6. Forzado</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Señala situaciones o diálogos artificiales donde se nota demasiado la intervención del autor empujando la trama</p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">7. Causa y efecto</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Cada escena debe ser consecuencia de la anterior y detonar la siguiente.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">7. Repetitivo</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Ocurre cuando se insiste en las mismas situaciones sin aportar nada nuevo volviendo predecible la experiencia</p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">8. Personajes secundarios funcionales</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Cada personaje adicional cumple un rol real (apoyo, obstáculo, contraste o detonante).</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">8. Vacíos</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Identifica los huecos argumentales y los cabos sueltos o sucesos sin lógica que rompen la inmersión</p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">9. Diálogos naturales</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Voces acordes a la personalidad y contexto de cada personaje, evitando monólogos expositivos.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">9. Originalidad</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Mide qué tanta identidad propia tiene la historia y cómo maneja los clichés para ofrecer una propuesta fresca</p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">10. Ritmo narrativo</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Equilibrio entre escenas de tensión/acción y pausas para diálogo o desarrollo.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">10. Moderado</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Representa un punto medio equilibrado sin llegar a ser demasiado intenso ni muy lento manteniendo un tono estable</p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">11. Gancho inicial</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Primeras escenas diseñadas para atrapar la atención del lector desde el arranque.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">11. </h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5"></p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">12. Tensión y stakes</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Que exista algo real en juego para que el desenlace importe.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">12. </h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5"></p>
         </div>
         <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">13. Continuidad visual y textual</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Sincronía entre lo narrado en la novela y lo ilustrado en las páginas del manga.</p>
-        </div>
-        <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">14. Tema o mensaje central</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Idea o reflexión de fondo que da unidad a toda la obra.</p>
-        </div>
-        <div class="p-3 rounded-lg bg-dark-base border border-dark-border">
-            <h4 class="text-sm sm:text-base font-semibold text-white">15. Cierre o gancho final</h4>
-            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5">Resolución del arco corto o final abierto bien construido que deje con ganas de más.</p>
+            <h4 class="text-sm sm:text-base font-semibold text-white">13. </h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-snug mt-0.5"></p>
         </div>
     </div>
 </details>
